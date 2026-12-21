@@ -1,0 +1,33 @@
+{
+ "n": 3639,
+ "name": "Forests & Woodland Trails Field Practice Coach",
+ "function": "plans a gentle field-practice routine for forest trails: sessions, waypoints, review time and a 4-week goal",
+ "palette": "#4ade80",
+ "layout": "orbit",
+ "port": 36390,
+ "defaults": [
+  3.0,
+  50.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  2.5,
+  24.0,
+  37.5,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Waypoints per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Waypoints per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 10 L88 52 H70 L96 86 H24 L50 52 H32Z\" fill=\"#4ade80\"/><path d=\"M60 86 V108\" stroke=\"#4ade80\" stroke-width=\"9\"/></svg>"
+}
